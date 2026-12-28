@@ -17,4 +17,5 @@ This project analyses employee data using Python,NumPy,Pandas and Matplotlib
 2. The IT department has the highest employee count,with 3 employees.
 3. Finance has the highest average salary.
 4. Marketing has no employess assigned.
-5. Employee salary distribution and department-wise performance were analysed using visulisations
+5. Employee salary distribution and department-wise performance were analysed using visulisations.
+# Project Status: Employee data analysis completed successfully.
