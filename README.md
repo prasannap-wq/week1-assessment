@@ -18,3 +18,4 @@ This project analyses employee data using Python,NumPy,Pandas and Matplotlib
 3. Finance has the highest average salary.
 4. Marketing has no employess assigned.
 5. Employee salary distribution and department-wise performance were analysed using visulisations
+# Project Status: Initial employee data analysis setup.
